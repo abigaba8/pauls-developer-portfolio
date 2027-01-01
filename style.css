@@ -117,6 +117,7 @@ html {
 }
 
 .section-heading {
+    text-align: center;
     font-size: 36px;
     color: #90ee90;
     margin-bottom: 30px;
@@ -366,6 +367,43 @@ html {
     font-size: 16px;
 }
 
+.services-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.services {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.service-card {
+    background-color: #111c33;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #263750;
+    transition: 0.3s ease;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #90ee90;
+    box-shadow: 0 8px 20px rgba(144, 238, 144, 0.12);
+}
+
+.service-card h3 {
+    color: #90ee90;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
 @media (max-width: 768px) {
     .skills-content,
     .projects-content {
@@ -429,6 +467,10 @@ html {
     display: block;
     width: fit-content;
     margin: 12px 0;
+}
+
+.services-content {
+    grid-template-columns: 1fr;
 }
 
 .home {
